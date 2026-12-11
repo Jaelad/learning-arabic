@@ -199,7 +199,7 @@
     verbs.forEach((entry, idx) => {
       const opt = document.createElement("option");
       opt.value = entry.verb;
-      opt.textContent = entry.meaning ? `${entry.verb} — ${entry.meaning}` : entry.verb;
+      opt.textContent = entry.verb;
       if (idx === 0) opt.selected = true;
       select.appendChild(opt);
     });
